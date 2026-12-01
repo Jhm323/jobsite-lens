@@ -1,0 +1,20 @@
+{
+  "name": "jobsite-lens",
+  "private": true,
+  "description": "Translate construction plans and jobsite text into a worker's chosen language.",
+  "packageManager": "pnpm@12.25.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test"
+  },
+  "devDependencies": {
+    "turbo": "2.11.13",
+    "typescript": "7.0.2"
+  }
+}
